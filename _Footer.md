@@ -1,1 +1,0 @@
-Continue to [Edit Your Linkent](https://github.com/montoulieu/link-ent/wiki/Edit-Your-Linkent)
